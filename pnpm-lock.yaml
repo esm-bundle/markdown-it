@@ -2,7 +2,7 @@ lockfileVersion: 5.4
 
 specifiers:
   '@rollup/plugin-commonjs': 21.1.0
-  '@rollup/plugin-json': 6.1.0
+  '@rollup/plugin-json': 6.2.0
   '@rollup/plugin-node-resolve': 13.3.0
   chai: 4.3.4
   concurrently: 9.2.5
@@ -23,7 +23,7 @@ specifiers:
 
 devDependencies:
   '@rollup/plugin-commonjs': 21.1.0_rollup@2.46.0
-  '@rollup/plugin-json': 6.1.0_rollup@2.46.0
+  '@rollup/plugin-json': 6.2.0_rollup@2.46.0
   '@rollup/plugin-node-resolve': 13.3.0_rollup@2.46.0
   chai: 4.3.4
   concurrently: 9.2.5
@@ -416,16 +416,16 @@ packages:
       rollup: 2.46.0
     dev: true
 
-  /@rollup/plugin-json/6.1.0_rollup@2.46.0:
-    resolution: {integrity: sha512-EGI2te5ENk1coGeADSIwZ7G2Q8CJS2sF120T7jLw4xFw9n7wIOXHo+kIYRAoVpJAN+kmqZSoO3Fp4JtoNF4ReA==}
+  /@rollup/plugin-json/6.2.0_rollup@2.46.0:
+    resolution: {integrity: sha512-ymyK4zCru6N7F2rbdjb6EbI0IcaF747OjYfT31zCsPMtBjMTTQ+HkYeepKIHWz+7QO+/pj8eWujfQoLMVIADVA==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
     dependencies:
-      '@rollup/pluginutils': 5.1.0_rollup@2.46.0
+      '@rollup/pluginutils': 5.6.1_rollup@2.46.0
       rollup: 2.46.0
     dev: true
 
@@ -456,18 +456,18 @@ packages:
       rollup: 2.46.0
     dev: true
 
-  /@rollup/pluginutils/5.1.0_rollup@2.46.0:
-    resolution: {integrity: sha512-XTIWOPPcpvyKI6L1NHo0lFlCyznUEyPmPY1mc3KpPVDYulHSTvyeLNVW00QTLIAFNhR3kYnJTQHeGqU4M3n09g==}
+  /@rollup/pluginutils/5.6.1_rollup@2.46.0:
+    resolution: {integrity: sha512-UlITTvTz384lAedpWucinI8jncqZ8tTf4CqupMVwu5NAoLYkugx4qQuw6WhST2gYKjg5UKiklmg32imWF2bX8Q==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
     dependencies:
       '@types/estree': 1.0.0
       estree-walker: 2.0.2
-      picomatch: 2.3.1
+      picomatch: 4.0.7
       rollup: 2.46.0
     dev: true
 
@@ -2191,6 +2191,11 @@ packages:
 
   /picomatch/4.0.3:
     resolution: {integrity: sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==}
+    engines: {node: '>=12'}
+    dev: true
+
+  /picomatch/4.0.7:
+    resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
     dev: true
 
